@@ -21,7 +21,7 @@
             <div class="flex">
                 <img src="./assets/Group.png" class="h-[50px]" alt="">
                 <div>
-                    <h2 class="font-bold">$<span>45000</span></h2>
+                    <h2 class="font-bold">$<span id="available-money">45000</span></h2>
                     <p class="text-[#08080880]">Available Balance</p>
                 </div>
             </div>
@@ -72,7 +72,7 @@
             <form action="" class="bg-white rounded-2xl p-8">
                 <div class="mb-3">
                     <h1>Select a Bank</h1>
-                    <select class="select rounded-3xl bg-[#f4f5f7] mt-2 w-full">
+                    <select class="select rounded-3xl bg-[#f4f5f7] mt-2 w-full" id="Bank">
                         <option selected disabled>Pick a Bank</option>
                         <option>Brac Bank</option>
                         <option>IFIC Bank</option>
@@ -82,23 +82,25 @@
                 <div>
                     <label for="" class="font-semibold">Bank Account Number</label>
                     <br>
-                    <input type="text" placeholder="Account Number" class="input rounded-3xl bg-[#f4f5f7] mt-2 w-full" />
+                    <input type="text" placeholder="Account Number" class="input rounded-3xl bg-[#f4f5f7] mt-2 w-full" id="ac-number"/>
                 </div>
                 <div>
                     <label for="" class="font-semibold">Amount to Add</label>
                     <br>
-                    <input type="text" placeholder="Amount" class="input rounded-3xl bg-[#f4f5f7] mt-2 w-full" />
+                    <input type="text" placeholder="Amount" class="input rounded-3xl bg-[#f4f5f7] mt-2 w-full" id="amount" />
                 </div>
                 <div>
                     <label for="" class="font-semibold">Pin Number</label>
                     <br>
-                    <input type="text" placeholder="Enter your pin" class="input rounded-3xl bg-[#f4f5f7] mt-2 w-full" />
+                    <input type="text" placeholder="Enter your pin" class="input rounded-3xl bg-[#f4f5f7] mt-2 w-full" id="add-pin" />
                 </div>
-                <button class="btn bg-[#0874F2] text-white w-full rounded-3xl mt-4" id="loginBtn">Add Money</button>
+                <button class="btn bg-[#0874F2] text-white w-full rounded-3xl mt-4" id="addBtn">Add Money</button>
             </form>
-
         </div>
     </div>
+
+    <!-- main js -->
+     <script src="./main.js"></script>
 </body>
 
 </html>
